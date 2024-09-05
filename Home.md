@@ -3,7 +3,7 @@ CATG (Collinearity-based Assembly correcTor GUI) is a GUI application base on Qt
 
 # Installation
 ## Download pre-build binary files
-User can download executable file with follwing links.  
+User can download executable file with following links.  
 1. Windows user  
 - https://github.com/sc-zhang/CATG/releases/download/v1.2.2/CATG-v1.2.2.exe
 - https://zenodo.org/records/13621059/files/CATG-v1.2.2.exe?download=1
