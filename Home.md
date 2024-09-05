@@ -48,10 +48,13 @@ More details of JCVI could be found in [JCVI](https://github.com/tanghaibao/jcvi
 
 ## Load files
 1. Click <kbd>LOAD FILES</kbd> button on the main form
+
 ![main_form](assets/main_form.png)
 
 2. The "File loader" window is shown below, user can select files by clicking <kbd>...</kbd> button or just drag file into text box.
+
 ![file_loader](assets/file_loader.png)
+
 **Notice:**
 The generation of required four files could be found in "Data preparation" section. 
     - "Query bed file" should be the bed file for new assembly, for test data is "qry.bed"
@@ -60,6 +63,7 @@ The generation of required four files could be found in "Data preparation" secti
     - "Query AGP file" should be the AGP file for new assembly, for test data is "qry.agp"
 
 3. After click <kbd>OK</kbd> button, the files would be loaded, and an collinearity figure while contigs classified and marked would be shown.
+
 ![original_collinearity_figure](assets/original_collinearity_figure.png)
 
 ## Opeartions
@@ -84,97 +88,145 @@ There are 9 opeartions can be selected, which can be used to correct assembled g
 
 
 After any opeartion, the contigs would be re-classfy and the blocks would remark automatically.
+
 ![operations](assets/operations.png)
+
 ### 1. Insert front
 **This operation can move one block to the front of another block.**
 Set "Source chromosome", "Source block id", "Target chromosome" and "Target block id", then select "Insert front" option, click <kbd>MODIFY</kbd> button.
 There is an example that move block 3 in chromosome 1 to the front of block 2 in chromosome 1:
 - Before
+
 ![1.insert_front_before](assets/1.insert_front_before.png)
+
 - After
+
 ![1.insert_front_after](assets/1.insert_front_after.png)
+
 - <kbd>Reverse</kbd> checked
+
 ![1.insert_front_after_rev](assets/1.insert_front_after_rev.png)
+
 
 ### 2. Insert back
 **This operation can move one block to the back of another block.**
 Set "Source chromosome", "Source block id", "Target chromosome" and "Target block id", then select "Insert back" option, click <kbd>MODIFY</kbd> button.
 There is an example that move block 1 in chromosome 1 to the back of block 3 in chromosome 1:
 - Before
+
 ![1.insert_front_before](assets/1.insert_front_before.png)
+
 - After
+
 ![1.insert_back_after](assets/2.insert_back_after.png)
+
 - <kbd>Reverse</kbd> checked
+
 ![2.insert_front_after_rev](assets/2.insert_back_after_rev.png)
+
 
 ### 3. Insert head
 **This operation can move one block to the head of chromosome**
 Set "Source chromosome", "Source block id", "Target chromosome" and "Target block id", then select "Insert head" option, click <kbd>MODIFY</kbd> button.
 There is an example that move block 3 in chromosome 1 to head of chromosome 1:
 - Before
+
 ![1.insert_front_before](assets/1.insert_front_before.png)
+
 - After
+
 ![3.insert_head_after](assets/3.insert_head_after.png)
+
 - <kbd>Reverse</kbd> checked
+
 ![3.insert_head_after_rev](assets/3.insert_head_after_rev.png)
+
 
 ### 4. Insert tail
 **This operation can move one block to the tail of chromosome**
 Set "Source chromosome", "Source block id", "Target chromosome" and "Target block id", then select "Insert tail" option, click <kbd>MODIFY</kbd> button.
 There is an example that move block 1 in chromosome 1 to tail of chromosome 1:
 - Before
+
 ![1.insert_front_before](assets/1.insert_front_before.png)
+
 - After
+
 ![4.insert_tail_after](assets/4.insert_tail_after.png)
+
 - <kbd>Reverse</kbd> checked
+
 ![4.insert_tail_after_rev](assets/4.insert_tail_after_rev.png)
+
 
 ### 5. Reverse chromosome
 **This operation reverse one chromosome**
 Set "Source chromosome", then select "Source chromosome" option, checked "Reverse" checkbox, click <kbd>MODIFY</kbd> button.
 There is an example that reverse the chromosome 1:
 - Before
+
 ![1.insert_front_before](assets/1.insert_front_before.png)
+
 - After
+
 ![5.rev_chr_after](assets/5.rev_chr_after.png)
+
 
 ### 6. Reverse block
 **This operation reverse one chromosome**
 Set "Source chromosome" and "Source block id", then select "Source block" option, checked "Reverse" checkbox, click <kbd>MODIFY</kbd> button.
 There is an example that reverse the block 1 in chromosome 1:
 - Before
+
 ![1.insert_front_before](assets/1.insert_front_before.png)
+
 - After
+
 ![6.rev_blk_after](assets/6.rev_blk_after.png)
+
 
 ### 7. Swap chromosomes
 **This operation swap two chromosomse**
 Set "Source chromosome" and "Target chromosome", then select "Swap chromosome" option, click <kbd>MODIFY</kbd> button.
 There is an example that swap chromosome 1 and chromosome 2:
 - Before
+
 ![7.swap_chr_before](assets/7.swap_chr_before.png)
+
 - After
+
 ![7.swap_chr_after](assets/7.swap_chr_after.png)
+
 
 ### 8. Swap blocks
 **This operation swap two blocks**
 Set "Source chromosome", "Source block id", "Target chromosome" and "Target block id", then select "Swap block" option, click <kbd>MODIFY</kbd> button.
 There is an example that swap the block 1 in chromosome 1 and the block 4 in chromosome 2:
 - Before
+
 ![7.swap_chr_before](assets/7.swap_chr_before.png)
+
 - After
+
 ![8.swap_blk_after](assets/8.swap_blk_after.png)
+
 
 ### 9. Delete block
 **This operation delete block**
 Set "Source chromosome" and "Source block id", then select "Delete block" option, click <kbd>MODIFY</kbd> button.
 There is an example that delete the block 3 in chromosome 1:
 - Before
+
 ![1.insert_front_before](assets/1.insert_front_before.png)
+
 - After
+
 ![9.delete_blk_after](assets/9.delete_blk_after.png)
+
 
 ## Other operations
 ### 1. Check the contigs in one block
 Once "Source chromosome" and "Source block id" was set, the "Contigs in current block" list would be automatically updated and show the order and orientation of contigs in this block.
+
 ![contigs_in_block](assets/contigs_in_block.png)
+
