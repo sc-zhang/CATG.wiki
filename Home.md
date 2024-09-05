@@ -62,7 +62,7 @@ The generation of required four files could be found in "Data preparation" secti
     - "Anchors file" should be the anchors file, for test data is "qry.ref.anchors"
     - "Query AGP file" should be the AGP file for new assembly, for test data is "qry.agp"
 
-3. After click <kbd>OK</kbd> button, the files would be loaded, and an collinearity figure while contigs classified and marked would be shown.
+3. After click <kbd>OK</kbd> button, the files would be loaded, and an collinearity figure while contigs cluster and marked would be shown.
 
 ![original_collinearity_figure](assets/original_collinearity_figure.png)
 
@@ -87,7 +87,7 @@ There are 9 opeartions can be selected, which can be used to correct assembled g
    Delete block from source chromosome.
 
 
-After any opeartion, the contigs would be re-classfy and the blocks would remark automatically.
+After any opeartion, the contigs would be re-cluster and the blocks would remark automatically.
 
 ![operations](assets/operations.png)
 
@@ -230,3 +230,27 @@ Once "Source chromosome" and "Source block id" was set, the "Contigs in current 
 
 ![contigs_in_block](assets/contigs_in_block.png)
 
+### 2. Re-cluster with other resolution
+Once different resolution was set, and click the <kbd>REFRESH</kbd> button, the contigs would be re-cluster, and the blocks would be remark.
+
+- Before
+
+![original_collinearity_figure](assets/original_collinearity_figure.png)
+
+- After
+
+![re-cluster](assets/re-cluster.png)
+
+### 3. Undo
+If user did a wrong operation, the <kbd>UNDO</kbd> button would cancel current operation and turn back to previours result.
+
+## Save results
+After correction like below
+
+![adjusted_collinearity_figure](assets/adjusted_collinearity_figure.png)
+
+After correct manually, the <kbd>SAVE FILES</kbd> button would let user select target position to save files.
+
+![saved_files](assets/saved_files.png)
+
+The *.tour files can be used to generate final assembly by [ALLHiC_build](https://github.com/tangerzhang/ALLHiC/blob/master/bin/ALLHiC_build) with the contig-level assembly (the one which was used to scaffold the genome before correction, the id and length of contigs should match which recorded in AGP file).
