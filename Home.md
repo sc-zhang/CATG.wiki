@@ -249,7 +249,7 @@ After correction like below
 
 ![adjusted_collinearity_figure](assets/adjusted_collinearity_figure.png)
 
-After correct manually, the <kbd>SAVE FILES</kbd> button would let user select target position to save files.
+Click the <kbd>SAVE FILES</kbd> button would let user select target position to save files.
 
 ![saved_files](assets/saved_files.png)
 
