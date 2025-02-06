@@ -3,7 +3,7 @@ CATG (Collinearity-based Assembly correcTor GUI) is a GUI application base on Qt
 
 # How to cite
 > CATG is now published in G3 Genes|Genomes|Genetics  
-> Zhang S, Du H, Zhang X, Wang B. 2024 Nov 22. Collinearity-based Assembly Correction Tool GUI: Software for collinearity-based genome assembly correction. G3 Genes|Genomes|Genetics.:jkae277. [doi:10.1093/g3journal/jkae277](https://doi.org/10.1093/g3journal/jkae277).
+> Shengcheng Zhang, Hejun Du, Xingtan Zhang, Binzhong Wang, Collinearity-based Assembly Correction Tool GUI: Software for collinearity-based genome assembly correction, G3 Genes|Genomes|Genetics, Volume 15, Issue 2, February 2025, jkae277, [https://doi.org/10.1093/g3journal/jkae277](https://doi.org/10.1093/g3journal/jkae277).
 
 # Installation
 ## Download pre-build binary files
